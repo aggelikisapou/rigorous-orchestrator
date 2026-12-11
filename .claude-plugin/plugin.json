@@ -1,0 +1,8 @@
+{
+  "name": "rigorous-orchestrator",
+  "version": "1.0.0",
+  "description": "Orchestrator + Software Factory pipeline with mandatory math/logic and QA sign-off",
+  "author": { "name": "Angeliki Sapountzaki" },
+  "license": "MIT",
+  "keywords": ["orchestrator", "subagents", "verification", "code-review"]
+}

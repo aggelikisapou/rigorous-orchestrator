@@ -1,0 +1,12 @@
+{
+  "name": "rigorous-tools",
+  "owner": { "name": "Angeliki Sapountzaki" },
+  "description": "Marketplace for the rigorous-orchestrator plugin",
+  "plugins": [
+    {
+      "name": "rigorous-orchestrator",
+      "source": "./",
+      "description": "Orchestrator + Software Factory pipeline with mandatory verification"
+    }
+  ]
+}
